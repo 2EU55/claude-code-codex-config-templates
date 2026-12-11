@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "canonicalSource": "https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share",
+  "liveMonitor": "https://jvlangai.com/alive?utm_source=github_repo7&utm_campaign=tutorial-share",
+  "summary": {
+    "totalMonitoredRelays": 775,
+    "onlineRelays": 360,
+    "survivalRatePct": 46.5,
+    "offline3dPlusWarning": 413,
+    "newlyOfflineThisWeek": [
+      "清风阁API (api.996444.cn)",
+      "LinkAPI (linkapi.ai)"
+    ],
+    "agentTokenShareBenchmark": "79% (OpenRouter State of AI 2026)",
+    "cacheMissPenaltyMultiplier": "8x-28x",
+    "verifiedTopStableSampleCount": 5
+  },
+  "topStableSample": [
+    {
+      "name": "KFC V50 API",
+      "quotes": 7355,
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "verifyUrl": "https://jvlangai.com/go/kfcv50-link"
+    },
+    {
+      "name": "数标标API",
+      "quotes": 3998,
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "verifyUrl": "https://jvlangai.com/go/api-ai-gaochao-cn"
+    },
+    {
+      "name": "Apilio",
+      "quotes": 3008,
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "verifyUrl": "https://jvlangai.com/go/api-apilio-ai"
+    },
+    {
+      "name": "comfly",
+      "quotes": 2962,
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "verifyUrl": "https://jvlangai.com/go/ai-comfly-org"
+    },
+    {
+      "name": "Zhenzhen's WorkShop",
+      "quotes": 2962,
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "verifyUrl": "https://jvlangai.com/go/ai-t8star-org"
+    }
+  ],
+  "notice": "Relay uptime and FX multipliers change daily. Always check today green-light status at https://jvlangai.com/alive before topping up."
+}

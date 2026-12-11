@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="380" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="238" y="67" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#7dd3fc" text-anchor="middle">JVLANGAI.COM · 2026-12-11 LIVE AUDIT</text>
+  <text x="48" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">Claude Code &amp; Codex Dual-Route</text>
+  <text x="48" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#accent)">Zero-Upload Config Templates</text>
+  <text x="48" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cbd5e1">cc-switch JSON · ~/.claude/settings.json · ~/.codex/config.toml (wire_api = "responses")</text>
+
+  <rect x="48" y="294" width="260" height="150" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="72" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">MONITORED RELAYS</text>
+  <text x="72" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#38bdf8">775</text>
+  <text x="72" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#cbd5e1">Only 360 Live (46.5%)</text>
+
+  <rect x="332" y="294" width="260" height="150" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="356" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">OFFLINE 3D+ WARNING</text>
+  <text x="356" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#f87171">413</text>
+  <text x="356" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#cbd5e1">Check green light daily</text>
+
+  <rect x="616" y="294" width="260" height="150" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="640" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">CACHE MISS PENALTY</text>
+  <text x="640" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#fbbf24">8x–28x</text>
+  <text x="640" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#cbd5e1">Agent = 79% of all tokens</text>
+
+  <rect x="900" y="294" width="252" height="150" rx="14" fill="#111827" stroke="#22c55e"/>
+  <text x="924" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#86efac">ZERO-UPLOAD TOOL</text>
+  <text x="924" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#4ade80">4 Formats</text>
+  <text x="924" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#cbd5e1">100% Local Browser Export</text>
+
+  <rect x="48" y="486" width="1104" height="92" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="76" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">Interactive Generator &amp; Live Relay Uptime: https://jvlangai.com/tools/config-generator</text>
+  <text x="76" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">Dual-Route Failover: Compliant Cloud Coding Plan (Aliyun Bailian) + 30-Day Verified Relay · CN / Global / EEA (EN/DE/FR)</text>
+</svg>

@@ -1,0 +1,38 @@
+# Claude Code & Codex CLI Dual-Route Config Templates (2026-12-11)
+
+> **2026-12-11 实测基准 / Live Audit**: Automated daily probes across **775 LLM API relays** show only **360 online (46.5% survival)** and **413 offline for 3+ consecutive days** (2 newly offline this week: 清风阁API / LinkAPI). Meanwhile, OpenRouter *State of AI 2026* confirms **AI agents drive 79% of token volume** (86,200 avg tokens/request) with **8x–28x cache-miss penalties**. Before topping up any relay, verify today's green-light uptime at **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo7&utm_campaign=tutorial-share)**.
+
+[![Live Pages ZH](https://img.shields.io/badge/Live_Guide-中文双线路-22c55e)](https://2eu55.github.io/claude-code-codex-config-templates/)
+[![Live Pages EN](https://img.shields.io/badge/Live_Guide-Global_EN-38bdf8)](https://2eu55.github.io/claude-code-codex-config-templates/en.html)
+[![Live Pages EEA](https://img.shields.io/badge/Live_Guide-EEA_EN%2FDE%2FFR-6366f1)](https://2eu55.github.io/claude-code-codex-config-templates/eea-eu.html)
+[![Interactive Zero-Upload Tool](https://img.shields.io/badge/Interactive_Generator-Zero_Upload-f59e0b)](https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share)
+
+![Claude Code & Codex Dual-Route Config Benchmark](docs/discover-1200x630.svg)
+
+## Interactive Zero-Upload Generator (Recommended)
+
+Generate tailored, 100% client-side (unit-tested **0 fetch / 0 XHR / 0 sendBeacon**) configurations with Top 40 live relay presets + compliant cloud fallback:
+
+- **Online Tool**: [https://jvlangai.com/tools/config-generator](https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share)
+- **Live Uptime Board (775 Relays)**: [https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo7&utm_campaign=tutorial-share)
+- **Compliant Cloud Coding Plan Audit**: [https://jvlangai.com/guides/claude-code-coding-plan](https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_repo7&utm_campaign=tutorial-share)
+
+## Included Sanitized Templates
+
+| File | Client / Tool | Key Anti-Nerf / Protocol Safeguards |
+| :--- | :--- | :--- |
+| [`templates/claude-settings.json`](templates/claude-settings.json) | Claude Code | `CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING=1`, `CLAUDE_CODE_EFFORT_LEVEL=high` |
+| [`templates/cc-switch-dual-route.json`](templates/cc-switch-dual-route.json) | cc-switch | Red-White Dual-Route failover (Compliant Cloud Primary + Live Relay Backup) |
+| [`templates/codex-config.toml`](templates/codex-config.toml) | OpenAI Codex CLI | Mandatory `wire_api = "responses"` to prevent 404/422 errors |
+| [`templates/shell-env.sh`](templates/shell-env.sh) | Bash / Zsh / CI | Session-scoped env vars, zero secrets in Git |
+| [`data/snapshot-2026-12-11.json`](data/snapshot-2026-12-11.json) | Benchmark Snapshot | Semi-veiled daily aggregate (775 monitored / 360 live / Top 5 sample) |
+
+## Cross-Platform Reference Matrix (2EU55)
+
+1. [AI API Relay Monitor Hub](https://2eu55.github.io/ai-api-relay-monitor/) (ZH / EU-EN / EU-DE / EU-FR + Hot Audits)
+2. [Claude Code & Codex Error Troubleshoot Guide](https://2eu55.github.io/claude-code-codex-api-relay-guide/)
+3. [LLM API Pricing vs Coding Plan Benchmark](https://2eu55.github.io/llm-api-pricing-vs-coding-plan/)
+4. [Claude Code Anti-Nerf & 5h Rate-Limit Audit](https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/)
+5. [Zero-Dependency CLI & Read-Only MCP Server](https://2eu55.github.io/jvlang-relay-cli/)
+6. [Coding Plan EU/CN & Nordic/DACH Benchmark](https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/)
+7. **[Dual-Route Config Templates (This Repo)](https://2eu55.github.io/claude-code-codex-config-templates/)**

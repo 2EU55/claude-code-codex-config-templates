@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "2026-12-11",
+  "source": "https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share",
+  "note": "Red-White Dual-Route Failover: Primary = Compliant Cloud Coding Plan (Aliyun Bailian Token Plan), Secondary = 30-day Verified Live Relay from https://jvlangai.com/alive",
+  "routes": [
+    {
+      "id": "primary-compliant-cloud",
+      "label": "Primary · Aliyun Bailian Coding Plan (Compliant / Invoice / Zero-Ban)",
+      "protocol": "anthropic-compatible",
+      "baseUrl": "https://dashscope.aliyuncs.com/apps/anthropic",
+      "apiKey": "REPLACE_WITH_ALIYUN_KEY",
+      "verifyUrl": "https://jvlangai.com/go/aliyun-coding-plan?utm_source=github_repo7&utm_campaign=tutorial-share",
+      "env": {
+        "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+        "CLAUDE_CODE_EFFORT_LEVEL": "high"
+      }
+    },
+    {
+      "id": "secondary-verified-relay",
+      "label": "Secondary · Verified Live Relay (Check Green Light at jvlangai.com/alive)",
+      "protocol": "anthropic-native",
+      "baseUrl": "https://YOUR_LIVE_RELAY_ENDPOINT",
+      "apiKey": "REPLACE_WITH_RELAY_KEY",
+      "liveCheckUrl": "https://jvlangai.com/alive?utm_source=github_repo7&utm_campaign=tutorial-share",
+      "env": {
+        "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+        "CLAUDE_CODE_EFFORT_LEVEL": "high"
+      }
+    }
+  ]
+}

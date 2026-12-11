@@ -1,0 +1,18 @@
+{
+  "_comment": "Claude Code dual-route anti-nerf template (2026-12-11). Generate your exact zero-upload config at https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share",
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://YOUR_VERIFIED_RELAY_DOMAIN_FROM_JVLANGAI_ALIVE",
+    "ANTHROPIC_AUTH_TOKEN": "sk-ant-REPLACE_WITH_YOUR_KEY",
+    "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+    "CLAUDE_CODE_EFFORT_LEVEL": "high",
+    "API_TIMEOUT_MS": "600000"
+  },
+  "model": "claude-sonnet-4-6",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob"
+    ]
+  }
+}

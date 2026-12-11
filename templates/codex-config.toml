@@ -1,0 +1,15 @@
+# ~/.codex/config.toml (2026-12-11)
+# Critical: OpenAI Codex CLI requires wire_api = "responses" (NOT chat/completions)
+# Interactive zero-upload generator: https://jvlangai.com/tools/config-generator?utm_source=github_repo7&utm_campaign=tutorial-share
+
+model_provider = "verified_relay"
+model = "gpt-5.5"
+model_reasoning_effort = "high"
+
+[model_providers.verified_relay]
+name = "Verified Live Relay (Verify status at https://jvlangai.com/alive)"
+base_url = "https://YOUR_VERIFIED_RELAY_DOMAIN/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
+request_max_retries = 3
+stream_idle_timeout_ms = 300000
